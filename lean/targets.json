@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-202027-6567-HofstadterQSequenceIsDefinedAtEveryPositiveIndex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "88abd5cdde2d386814ebd7cc1de251773d7da8aca41d58c057ca839d66c95677",
+      "source": {
+        "revision": "14aeba55914abdc738cbf1b6048f42a643bd4f37",
+        "path": "README.md",
+        "sha256": "9546469d7b3397a9f822790453a53b28d6fd46c88016865887040e193f564c9c",
+        "authors": [
+          "Nathan Fox"
+        ],
+        "locator": "A New Approach to the Hofstadter Q-Recurrence, arXiv:1807.01365v1, Section 1, second paragraph, p. 1.",
+        "prior_credit": "Douglas R. Hofstadter introduced the recurrence. Nathan Fox explicitly poses infinitude in Section 1. The Formal Conjectures declaration Erdos422.erdos_422.variants.well_defined gives a prior Lean statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a function $Q:\\mathbb{Z}_{>0}\\to\\mathbb{Z}_{>0}$ satisfying the initial conditions and the guarded recurrence below at every positive index?",
+          "title": "Is Hofstadter’s Q sequence defined at every positive index?",
+          "value": "Determining whether the recurrence runs indefinitely establishes whether its original two initial values generate a term at every positive index."
+        },
+        "zh": {
+          "statement": "是否存在函数 $Q:\\mathbb{Z}_{>0}\\to\\mathbb{Z}_{>0}$，使下列初始条件与带下标约束的递推式在所有正整数下标处成立？",
+          "title": "霍夫施塔特 Q 数列是否在每个正整数下标处都有定义？",
+          "value": "确定这条递推能否一直进行，就能判定原始的两个初始值是否为每个正整数下标生成一项。"
+        }
+      }
+    }
+  }
 }
